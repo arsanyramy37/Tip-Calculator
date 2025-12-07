@@ -1,0 +1,8 @@
+2- map() : returns a new array after doing some function on every index , 
+filter() : returns a new array only contains the elements that accepted the function , 
+reduce() : It calls the callback on every element and updates the accumulator with a new value each time, then returns one final value.
+
+3- Destructuring : a way to extract value from an array or an object. 
+
+bonus => event bubbling : doing a function on the specified element (default) , 
+event capturing : the opposite of event bubbling it does the function or event from the root or parent to the child (specified element) which i want to do the event on it , doesn't work without (capture : true;)

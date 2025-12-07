@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Calculator</title>
+  </head>
+  <body>
+    <h1 class="title">
+      SPLI<br />
+      TTER
+    </h1>
+
+    <div class="mainContainer">
+      <div class="left">
+        <label>Bill</label>
+        <div class="input-box">
+          <span>$</span>
+          <input id="bill" type="number" placeholder="0" min="0" />
+        </div>
+
+        <label>Select Tip %</label>
+        <div class="tips">
+          <button class="tip-btn">5%</button>
+          <button class="tip-btn">10%</button>
+          <button class="tip-btn">15%</button>
+          <button class="tip-btn">25%</button>
+          <button class="tip-btn">50%</button>
+          <input id="customTip" type="number" placeholder="Custom" min="0" />
+        </div>
+
+        <label>
+          Number of People
+          <span id="error" class="error">Can't be zero or negative</span>
+        </label>
+
+        <div class="input-box">
+          <i class="fa-regular fa-user"></i>
+          <input id="people" type="number" placeholder="0" min="1" />
+        </div>
+      </div>
+
+      <div class="right">
+        <div class="result-box">
+          <div class="text">
+            <p>Tip Amount<br /><span>/ person</span></p>
+          </div>
+          <p class="value" id="tipAmount">$0.00</p>
+        </div>
+
+        <div class="result-box">
+          <div class="text">
+            <p>Total<br /><span>/ person</span></p>
+          </div>
+          <p class="value" id="total">$0.00</p>
+        </div>
+
+        <button id="reset" class="reset" disabled>RESET</button>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
